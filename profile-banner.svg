@@ -1,26 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-labelledby="t d">
-<title id="t">Subham</title><desc id="d">A violet evening with a warm yellow moon. B.Tech CSE and AI student, Telegram bot builder and data analysis learner.</desc>
+<title id="t">Subham</title><desc id="d">A violet evening with a warm yellow moon, drifting fog and shooting stars. Subham builds Telegram bots and explores data analysis.</desc>
 <defs>
 <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#201634"/><stop offset="1" stop-color="#54396a"/></linearGradient>
 <radialGradient id="light"><stop stop-color="#ffdd8a" stop-opacity=".5"/><stop offset="1" stop-color="#ffdd8a" stop-opacity="0"/></radialGradient>
 <linearGradient id="moon" x2=".5" y2="1"><stop stop-color="#fff2bb"/><stop offset="1" stop-color="#efb95f"/></linearGradient>
 <clipPath id="bounds"><rect x="1" y="1" width="878" height="338" rx="26"/></clipPath>
+<radialGradient id="mist"><stop stop-color="#c5a0e9" stop-opacity=".25"/><stop offset="1" stop-color="#c5a0e9" stop-opacity="0"/></radialGradient>
 </defs>
-<style>.glow{animation:warmth 6s ease-in-out infinite}.star{animation:twinkle 4s ease-in-out infinite}.late{animation-delay:-1.6s}@keyframes warmth{50%{opacity:.62}}@keyframes twinkle{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){.glow,.star{animation:none}}</style>
+<style>.glow{animation:warmth 6s ease-in-out infinite}.star{animation:twinkle 4s ease-in-out infinite}.late{animation-delay:-1.6s}@keyframes warmth{50%{opacity:.62}}@keyframes twinkle{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){.glow,.star{animation:none}}.drift{animation:drift 9s ease-in-out infinite alternate}.meteor{animation:meteor 7s ease-in-out infinite}.meteor.b{animation-delay:-3.2s}.orbit{animation:orbit 7s linear infinite;transform-origin:693px 143px}.fleck{animation:rise 5s ease-in-out infinite}.fleck.b{animation-delay:-2.3s}
+@keyframes drift{to{transform:translateX(105px)}}@keyframes meteor{0%,14%,100%{opacity:0;transform:translate(120px,-75px)}19%{opacity:.9}34%{opacity:0;transform:translate(-170px,120px)}35%,99%{opacity:0}}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes rise{50%{opacity:.35;transform:translateY(-15px)}}
+@media(prefers-reduced-motion:reduce){.drift,.meteor,.orbit,.fleck{animation:none}.meteor{display:none}}
+</style>
 <g clip-path="url(#bounds)">
 <rect width="880" height="340" fill="url(#sky)"/>
 <ellipse class="glow" cx="694" cy="149" rx="205" ry="174" fill="url(#light)"/>
+<ellipse class="drift" cx="598" cy="220" rx="252" ry="37" fill="url(#mist)"/>
+<g class="meteor"><path d="M718 31l-48 31" stroke="#f4d798" stroke-width="1.5"/><circle cx="670" cy="62" r="2.8" fill="#fff3c7"/></g>
+<g class="meteor b"><path d="M868 50l-43 28" stroke="#e9bdf7" stroke-width="1.5"/><circle cx="825" cy="78" r="2.5" fill="#ffedc7"/></g>
 <circle cx="693" cy="143" r="59" fill="url(#moon)"/>
 <circle cx="693" cy="143" r="76" fill="none" stroke="#f6da94" opacity=".27"/>
+<g class="orbit"><circle cx="693" cy="67" r="3.6" fill="#ffe1a5"/></g>
+<circle class="fleck" cx="758" cy="278" r="2.2" fill="#f8de97"/><circle class="fleck b" cx="648" cy="258" r="2" fill="#f8de97"/>
 <ellipse cx="693" cy="143" rx="134" ry="46" transform="rotate(-21 693 143)" fill="none" stroke="#f6da94" opacity=".37" stroke-dasharray="3 7"/>
 <g fill="#ffdf99"><circle class="star" cx="575" cy="86" r="3"/><circle class="star late" cx="791" cy="84" r="3"/><circle class="star" cx="810" cy="170" r="2"/><circle class="star late" cx="597" cy="204" r="2"/><path class="star" d="M768 215v20m-10-10h20" stroke="#fff0b7" stroke-width="1.5"/></g>
 <path d="M460 296Q669 216 880 272V340H460Z" fill="#4a3363"/>
 <path d="M409 340Q656 253 880 308V340Z" fill="#322447"/>
 <path d="M560 288Q730 245 881 270M597 303Q748 275 881 291" fill="none" stroke="#e5ba79" opacity=".38"/>
-<text x="60" y="79" font-family="system-ui,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#f7d891">B.TECH CSE + AI</text>
-<text x="53" y="181" font-family="Georgia,serif" font-size="94" letter-spacing="-4" fill="#fff4db">Subham</text>
-<path d="M61 207h376" stroke="#d8aa6a" opacity=".64"/>
-<text x="61" y="249" font-family="system-ui,sans-serif" font-size="24" fill="#f0dcff">Telegram bot builder</text>
-<text x="61" y="282" font-family="system-ui,sans-serif" font-size="20" fill="#dfc4ef">Learning data analysis</text>
+<text x="53" y="154" font-family="Georgia,serif" font-size="94" letter-spacing="-4" fill="#fff4db">Subham</text>
+<path d="M61 179h376" stroke="#d8aa6a" opacity=".64"/>
+<text x="61" y="228" font-family="system-ui,sans-serif" font-size="24" fill="#f0dcff">Telegram bot builder</text>
+<text x="61" y="263" font-family="system-ui,sans-serif" font-size="20" fill="#dfc4ef">Learning data analysis</text>
 </g><rect x="1" y="1" width="878" height="338" rx="26" fill="none" stroke="#ba95cb" stroke-opacity=".6" stroke-width="2"/>
 </svg>
