@@ -1,4 +1,4 @@
-![Subham — Telegram bot builder exploring data analysis](./profile-banner.svg)
+![Cinematic purple serpent circles the gold SUBHAM lettering and shoots lightning to the right](./cinematic-lightning-snake.gif)
 
 <p align="center">
   <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
@@ -61,3 +61,5 @@ The funnel counts distinct users once per stage. The traffic chart and failure r
 ## Find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-58406E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/berelaxwithmrrelax-cell)
+
+[![Instagram @hyb.rog](https://img.shields.io/badge/Instagram-@hyb.rog-E7C57A?style=for-the-badge&logo=instagram&logoColor=white&labelColor=58406E)](https://www.instagram.com/hyb.rog/)
