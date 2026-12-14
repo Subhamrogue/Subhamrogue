@@ -25,9 +25,9 @@ Python Telegram builds built with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` �
 
 ## Data Analysis
 
-### Telegram Bot Analytics — Portfolio Case Study
+### [Telegram Bot Analytics — Portfolio Case Study](https://github.com/berelaxwithmrrelax-cell/telegram-bot-analytics)
 
-I used a **simulated week of Telegram bot activity** to explore three product questions. When is traffic highest? Where do coupon buyers drop off? What share of commands fail?
+I used a **simulated week of Telegram bot activity** ([SQL + pandas + matplotlib repo](https://github.com/berelaxwithmrrelax-cell/telegram-bot-analytics)) to explore three product questions. When is traffic highest? Where do coupon buyers drop off? What share of commands fail?
 
 ![Seven-day Telegram bot dashboard. 4,390 commands, 63.8% coupon conversion, and 0.77% failed commands. Saturday peaked at 790 commands.](./bot-analytics.svg)
 
