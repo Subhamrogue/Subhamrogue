@@ -1,0 +1,66 @@
+name: Contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/contribution-snake.yml']
+
+permissions: {}
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Render contribution grid
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            snake-light.svg?palette=github-light&color_snake=#A267D0&color_dots=#F2ECF6,#DEC9EC,#C79BDE,#A66CC8,#7644A0
+            snake-dark.svg?palette=github-dark&color_snake=#F6D78E&color_dots=#2C2237,#513768,#775091,#9E70B8,#C69BD9
+      - name: Save generated images
+        uses: actions/upload-artifact@v4
+        with:
+          name: contribution-snake
+          path: snake-*.svg
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Retrieve generated images
+        uses: actions/download-artifact@v4
+        with:
+          name: contribution-snake
+      - name: Publish images to the snake-assets branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch=snake-assets
+          if ! gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$branch" --silent; then
+            gh api "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/heads/$branch" -f sha="$GITHUB_SHA" --silent
+          fi
+          for file in snake-light.svg snake-dark.svg; do
+            endpoint="repos/$GITHUB_REPOSITORY/contents/$file"
+            current_sha=$(gh api "$endpoint?ref=$branch" --jq .sha 2>/dev/null || true)
+            args=()
+            if [[ -n "$current_sha" ]]; then args+=(-f "sha=$current_sha"); fi
+            gh api --method PUT "$endpoint" -f "branch=$branch" \
+              -f "message=Refresh $file" -f "content=$(base64 -w0 "$file")" "${args[@]}" --silent
+          done
