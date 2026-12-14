@@ -14,14 +14,14 @@ A student-made question paper archive for B.Tech CSE & AI. Browse by semester, s
 
 ## Telegram Bot Lab
 
-Four Telegram builds across commerce, group chats, music, and bot creation.
+Python Telegram builds built with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` — covering digital commerce, Mini App music playback, and in-Telegram bot creation.
 
-| Build | What it does |
-| :--- | :--- |
-| 🎟️ **Coupon-selling bots** | Let users browse and buy coupons inside Telegram. |
-| 💬 **Group interactions bot** | Adds bot-driven interactions to group conversations. |
-| 🎵 **Song-playing bots** | Let users request and play songs through Telegram. |
-| 🤖 **Telegram Bot Maker** | A bot for creating other Telegram bots from within Telegram. |
+| Build | Repository | What it does |
+| :--- | :--- | :--- |
+| 🎟️ **Coupon Selling Bot** | [telegram-coupon-seller-bot](https://github.com/berelaxwithmrrelax-cell/telegram-coupon-seller-bot) | Digital coupon storefront with SQLite inventory, payment reference verification, and atomic code delivery. |
+| 🎵 **Song Playing Bot** | [telegram-song-player-bot](https://github.com/berelaxwithmrrelax-cell/telegram-song-player-bot) | Direct song-name search with the **PulseWave** Telegram Mini App audio player, chat queues, and on-demand audio sending. |
+| 🤖 **Telegram Bot Maker** | [telegram-bot-maker](https://github.com/berelaxwithmrrelax-cell/telegram-bot-maker) | Bot factory inside Telegram supporting 10 live templates (Music, Coupon Store, Support, FAQ, Feedback, Notes, Polls, File IDs, Welcome, Echo), stats, and broadcasts. |
+| 🛠️ **Panel Bot** | [Panelbot](https://github.com/berelaxwithmrrelax-cell/Panelbot) | Public Telegram panel bot repository. |
 
 ## Data Analysis
 
