@@ -2,7 +2,7 @@
   <title id="title">Subham</title>
   <desc id="desc">Subham, Telegram bot builder, with an animated sound wave inspired by his music bots.</desc>
   <defs>
-    <linearGradient id="spectrum"><stop stop-color="#906bb6"/><stop offset=".5" stop-color="#bc92df"/><stop offset="1" stop-color="#d4a768"/></linearGradient>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="460" y1="108" x2="812" y2="108"><stop stop-color="#906bb6"/><stop offset=".5" stop-color="#bc92df"/><stop offset="1" stop-color="#d4a768"/></linearGradient>
     <radialGradient id="halo"><stop stop-color="#ac79d3" stop-opacity=".17"/><stop offset="1" stop-color="#ac79d3" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
