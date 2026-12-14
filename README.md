@@ -1,4 +1,4 @@
-![Subham — B.Tech CSE & AI student, Telegram bot builder, learning data analysis](./profile-banner.svg)
+![Subham — Telegram bot builder exploring data analysis](./profile-banner.svg)
 
 <p align="center">
   <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
@@ -14,32 +14,40 @@ A student-made question paper archive for B.Tech CSE & AI. Browse by semester, s
 
 ## Telegram Bot Lab
 
-I build Telegram bots and experiment with how simple commands can turn a chat into a tool.
+Four Telegram builds across commerce, group chats, music, and bot creation.
 
-<details>
-<summary><b>See a sample bot interaction</b></summary>
-<br>
-
-| You type | Example bot reply |
+| Build | What it does |
 | :--- | :--- |
-| <code>/start</code> | Hi! Use <code>/help</code> to see what I can do. |
-| <code>/help</code> | Here are the available commands. |
-
-</details>
+| 🎟️ **Coupon-selling bots** | Let users browse and buy coupons inside Telegram. |
+| 💬 **Group interactions bot** | Adds bot-driven interactions to group conversations. |
+| 🎵 **Song-playing bots** | Let users request and play songs through Telegram. |
+| 🤖 **Telegram Bot Maker** | A bot for creating other Telegram bots from within Telegram. |
 
 ## Data Analysis
 
-I'm learning data analysis with Python, starting with small datasets I can clean, summarize, and explain.
+### Telegram Bot Analytics — Portfolio Case Study
 
-**Practice example.** In a six-score sample, the average is **70.5** and **5 of 6** scores meet a pass mark of 40. Open the breakdown to see the input and results.
+I used a **simulated week of Telegram bot activity** to explore three product questions. When is traffic highest? Where do coupon buyers drop off? What share of commands fail?
+
+![Seven-day Telegram bot dashboard. 4,390 commands, 63.8% coupon conversion, and 0.77% failed commands. Saturday peaked at 790 commands.](./bot-analytics.svg)
+
+The coupon funnel lost **600 users between opening an offer and starting checkout**, compared with **270** between checkout and redemption. In this scenario, I'd investigate the offer-to-checkout step first, then check whether the pattern holds by coupon and traffic source.
 
 <details>
-<summary><b>See the score breakdown</b></summary>
+<summary><b>Explore the numbers behind the dashboard</b></summary>
 <br>
 
-| Scores | Lowest | Highest | Average |
-| :--- | ---: | ---: | ---: |
-| 85, 45, 90, 32, 76, 95 | 32 | 95 | 70.5 |
+| Mon | Tue | Wed | Thu | Fri | Sat | Sun | Total |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 480 | 520 | 610 | 570 | 680 | 790 | 740 | **4,390** |
+
+| Metric | Calculation |
+| :--- | :--- |
+| Coupon funnel | 2,400 offer visitors → 1,800 checkout starts → 1,530 redemptions |
+| Coupon conversion | 1,530 redemptions / 2,400 offer visitors = **63.8%** |
+| Command failure rate | 34 failed commands / 4,390 commands = **0.77%** |
+
+The funnel counts distinct users once per stage. The traffic chart and failure rate count command events.
 
 </details>
 
