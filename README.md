@@ -21,7 +21,7 @@ Python Telegram builds built with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` �
 | 🎟️ **Coupon Selling Bot** | [telegram-coupon-seller-bot](https://github.com/berelaxwithmrrelax-cell/telegram-coupon-seller-bot) | Digital coupon storefront with SQLite inventory, payment reference verification, and atomic code delivery. |
 | 🎵 **Song Playing Bot** | [telegram-song-player-bot](https://github.com/berelaxwithmrrelax-cell/telegram-song-player-bot) | Direct song-name search with the **PulseWave** Telegram Mini App audio player, chat queues, and on-demand audio sending. |
 | 🤖 **Telegram Bot Maker** | [telegram-bot-maker](https://github.com/berelaxwithmrrelax-cell/telegram-bot-maker) | Bot factory inside Telegram supporting 10 live templates (Music, Coupon Store, Support, FAQ, Feedback, Notes, Polls, File IDs, Welcome, Echo), stats, and broadcasts. |
-| 🛠️ **Panel Bot** | [Panelbot](https://github.com/berelaxwithmrrelax-cell/Panelbot) | Public Telegram panel bot repository. |
+| ⭐ **Star Panel Referral Bot** | [Panelbot](https://github.com/berelaxwithmrrelax-cell/Panelbot) | Referral & points reward bot (`python-telegram-bot` + SQLite) with dual-channel join verification, daily points, leaderboard, anti-cheat checks, and admin broadcast/stats. |
 
 ## Data Analysis
 
