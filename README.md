@@ -1,19 +1,29 @@
-# Hi, I'm Subham 👋
+![Subham — B.Tech CSE & AI student, Telegram bot builder, learning data analysis](./profile-banner.svg)
 
-![Animated intro: B.Tech CSE and AI student, Telegram bot builder, learning data analysis](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&duration=2500&pause=1000&color=BD603F&width=440&height=42&lines=B.Tech+CSE+%26+AI+student;Telegram+bot+builder;Learning+data+analysis)
-
-I'm a B.Tech CSE & AI student. I build Telegram bots and web tools for students. I know the basics of Python and C, and I'm currently learning data analysis.
+<p align="center">
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
+  <a href="https://ssctu-students.pages.dev/">Open SSCTU Papers ↗</a>
+</p>
 
 ## Projects
 
-**SSCTU Papers** is a student-made question paper archive for B.Tech CSE & AI students. You can browse internal and external exam papers by semester, subject, and year, then preview or download available papers.
+> **SSCTU Papers** &nbsp; · &nbsp; 🟢 Live web app  
+> A student-made archive for B.Tech CSE & AI exam papers. Browse internal and external exams by semester, subject, or year, then preview or download the available papers.  
+> **[Explore the archive ↗](https://ssctu-students.pages.dev/)**
 
-[![Open SSCTU Papers](https://img.shields.io/badge/Open-SSCTU%20Papers-9A4936?style=for-the-badge)](https://ssctu-students.pages.dev/)
+> **Telegram bots** &nbsp; · &nbsp; 🤖 Bot projects  
+> I build bots to experiment with how a chat can become the interface for a tool.
 
-**Telegram bots** are how I practice building tools that people can use directly from a chat.
+## Toolkit
 
-## Skills
+![Python fundamentals](https://img.shields.io/badge/Python-Fundamentals-0e7490?style=for-the-badge&logo=python&logoColor=white)
+![C fundamentals](https://img.shields.io/badge/C-Fundamentals-6d28d9?style=for-the-badge&logo=c&logoColor=white)
+![Learning data analysis](https://img.shields.io/badge/Data%20Analysis-Learning-047857?style=for-the-badge)
 
-![Python](https://img.shields.io/badge/Python-fundamentals-24334B?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-fundamentals-24334B?style=flat-square&logo=c&logoColor=white)
-![Data analysis](https://img.shields.io/badge/Data%20analysis-learning-9A4936?style=flat-square)
+<details>
+<summary><b>What I'm learning right now</b></summary>
+
+I'm moving from writing Python programs to using Python to make sense of data. I'm learning how to organize a dataset, summarize it, and explain what the results show.
+
+</details>
