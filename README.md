@@ -1,4 +1,4 @@
-![Subham and an animated purple-to-gold sound wave](./subham-soundwave.svg)
+![Subham under a warm golden moon with a violet sky and animated shooting stars](./profile-banner.svg)
 
 <p align="center">
   <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
