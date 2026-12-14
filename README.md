@@ -1,4 +1,4 @@
-![Cinematic purple serpent circles the gold SUBHAM lettering and shoots lightning to the right](./cinematic-lightning-snake.gif)
+![Subham and an animated purple-to-gold sound wave](./subham-soundwave.svg)
 
 <p align="center">
   <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
