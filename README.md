@@ -1,36 +1,75 @@
-![Subham under a golden moon in a violet sky](./profile-banner.svg)
+![Subham under a warm golden moon with a violet sky and animated shooting stars](./profile-banner.svg)
 
 # Hi, I’m Subham
 
-I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier for students to find, and use SQL and Python to understand how people move through a product.
+I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier for students to find, and use SQL and Python to analyze how people use a product.
 
-[SSCTU Papers](https://ssctu-students.pages.dev/) · [GitHub repositories](https://github.com/Subhamrogue?tab=repositories) · [Instagram](https://www.instagram.com/hyb.rog/)
+<p align="center">
+  <a href="#ssctu-papers">SSCTU Papers</a> &nbsp;·&nbsp;
+  <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
+  <a href="#data-analysis">Data Analysis</a> &nbsp;·&nbsp;
+  <a href="#contribution-snake">Contribution Snake</a> &nbsp;·&nbsp;
+  <a href="#find-me">Find me</a>
+</p>
 
-## Featured projects
+## SSCTU Papers
 
-| Project | What I built | Tools |
-| --- | --- | --- |
-| [SSCTU Papers ↗](https://ssctu-students.pages.dev/) | A student-made archive for B.Tech CSE & AI. Students can browse internal and external exam papers by semester, subject, and year, then preview or download available papers. | Cloudflare Pages |
-| [Music by Relax](https://github.com/Subhamrogue/telegram-song-player-bot) | A Telegram music bot with song search, a Mini App player, chat queues, and on-demand audio delivery. | Python, Telegram Mini Apps |
-| [Telegram Bot Maker](https://github.com/Subhamrogue/telegram-bot-maker) | A bot builder inside Telegram that creates and manages template-based bots for support, FAQs, polls, and more. | Python, aiogram, SQLite |
-| [Telegram Bot Analytics](https://github.com/Subhamrogue/telegram-bot-analytics) | A case study on traffic peaks, command failures, and coupon checkout conversion using simulated bot activity. | SQL, pandas, matplotlib |
-| [Coupon Seller Bot](https://github.com/Subhamrogue/telegram-coupon-seller-bot) | A digital coupon storefront with code inventory, payment verification, and automated delivery. | Python, SQLite |
-| [Star Panel Referral Bot](https://github.com/Subhamrogue/Panelbot) | A referral and rewards bot with channel-join verification, daily points, a leaderboard, and admin broadcasts. | Python, python-telegram-bot, SQLite |
+A student-made question paper archive for B.Tech CSE & AI. Browse by semester, subject, or year, then preview or download available internal and external exam papers.
 
-## Analytics case study
+[![Open SSCTU Papers](https://img.shields.io/badge/Open-SSCTU%20Papers-E7C57A?style=for-the-badge&labelColor=58406E)](https://ssctu-students.pages.dev/)
 
-![Simulated seven-day bot activity dashboard showing 4,390 commands, 63.8% coupon checkout conversion, a 0.77% command failure rate, and a Saturday peak of 790 commands](./bot-analytics.svg)
+## Telegram Bot Lab
 
-In the simulated dataset, 600 users dropped off between opening an offer and starting checkout. Another 270 dropped off before redemption. I’d start by comparing the first step across coupon types and traffic sources. [Explore the analysis and code](https://github.com/Subhamrogue/telegram-bot-analytics).
+I build Telegram bots with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` for digital commerce, Mini App music playback, and in-Telegram bot creation.
+
+| Build | Repository | What it does |
+| :--- | :--- | :--- |
+| 🎟️ **Coupon Selling Bot** | [telegram-coupon-seller-bot](https://github.com/Subhamrogue/telegram-coupon-seller-bot) | Digital coupon storefront with SQLite inventory, payment reference verification, and atomic code delivery. |
+| 🎵 **Music by Relax** | [telegram-song-player-bot](https://github.com/Subhamrogue/telegram-song-player-bot) | Direct song-name search with a Telegram Mini App audio player, chat queues, and on-demand audio sending. |
+| 🤖 **Telegram Bot Maker** | [telegram-bot-maker](https://github.com/Subhamrogue/telegram-bot-maker) | Bot factory inside Telegram supporting 10 live templates (Music, Coupon Store, Support, FAQ, Feedback, Notes, Polls, File IDs, Welcome, Echo), stats, and broadcasts. |
+| ⭐ **Star Panel Referral Bot** | [Panelbot](https://github.com/Subhamrogue/Panelbot) | Referral & points reward bot (`python-telegram-bot` + SQLite) with dual-channel join verification, daily points, leaderboard, anti-cheat checks, and admin broadcast/stats. |
+
+## Data Analysis
+
+### [Telegram Bot Analytics — Portfolio Case Study](https://github.com/Subhamrogue/telegram-bot-analytics)
+
+I used a **simulated week of Telegram bot activity** ([SQL + pandas + matplotlib repo](https://github.com/Subhamrogue/telegram-bot-analytics)) to explore three product questions. When is traffic highest? Where do coupon buyers drop off? What share of commands fail?
+
+![Seven-day Telegram bot dashboard. 4,390 commands, 63.8% coupon conversion, and 0.77% failed commands. Saturday peaked at 790 commands.](./bot-analytics.svg)
+
+The coupon funnel lost **600 users between opening an offer and starting checkout**, compared with **270** between checkout and redemption. In this scenario, I'd investigate the offer-to-checkout step first, then check whether the pattern holds by coupon and traffic source.
+
+<details>
+<summary><b>Explore the numbers behind the dashboard</b></summary>
+<br>
+
+| Mon | Tue | Wed | Thu | Fri | Sat | Sun | Total |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 480 | 520 | 610 | 570 | 680 | 790 | 740 | **4,390** |
+
+| Metric | Calculation |
+| :--- | :--- |
+| Coupon funnel | 2,400 offer visitors → 1,800 checkout starts → 1,530 redemptions |
+| Coupon conversion | 1,530 redemptions / 2,400 offer visitors = **63.8%** |
+| Command failure rate | 34 failed commands / 4,390 commands = **0.77%** |
+
+The funnel counts distinct users once per stage. The traffic chart and failure rate count command events.
+
+</details>
 
 ## What I’m learning
 
 I’m building on my Python and C fundamentals and practicing SQL, pandas, and data visualization through projects like the bot analytics case study.
 
-## Contribution snake
+## Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Subhamrogue/Subhamrogue/snake-assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Subhamrogue/Subhamrogue/snake-assets/snake-light.svg">
   <img alt="Animated snake on my GitHub contribution grid" src="https://raw.githubusercontent.com/Subhamrogue/Subhamrogue/snake-assets/snake-light.svg">
 </picture>
+
+## Find me
+
+[![GitHub](https://img.shields.io/badge/GitHub-58406E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subhamrogue)
+
+[![Instagram @hyb.rog](https://img.shields.io/badge/Instagram-@hyb.rog-E7C57A?style=for-the-badge&logo=instagram&logoColor=white&labelColor=58406E)](https://www.instagram.com/hyb.rog/)
