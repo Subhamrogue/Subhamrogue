@@ -26,6 +26,10 @@ A student-made question paper archive for B.Tech CSE & AI. Browse by semester, s
 </tr>
 </table>
 
+<table width="100%">
+<tr>
+<td width="760">
+
 ## Telegram Bot Lab
 
 I build Telegram bots with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` for digital commerce, Mini App music playback, and in-Telegram bot creation.
@@ -36,6 +40,14 @@ I build Telegram bots with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` for digi
 | 🎵 **Music by Relax** | [telegram-song-player-bot](https://github.com/Subhamrogue/telegram-song-player-bot) | Direct song-name search with a Telegram Mini App audio player, chat queues, and on-demand audio sending. |
 | 🤖 **Telegram Bot Maker** | [telegram-bot-maker](https://github.com/Subhamrogue/telegram-bot-maker) | Bot factory inside Telegram supporting 10 live templates (Music, Coupon Store, Support, FAQ, Feedback, Notes, Polls, File IDs, Welcome, Echo), stats, and broadcasts. |
 | ⭐ **Star Panel Referral Bot** | [Panelbot](https://github.com/Subhamrogue/Panelbot) | Referral & points reward bot (`python-telegram-bot` + SQLite) with dual-channel join verification, daily points, leaderboard, anti-cheat checks, and admin broadcast/stats. |
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="760">
 
 ## Data Analysis
 
@@ -65,19 +77,51 @@ The funnel counts distinct users once per stage. The traffic chart and failure r
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="760">
+
 ## How I built it
 
 - **Music by Relax.** Playback history and the upcoming queue serve different jobs. Previous follows the songs already played, while Next moves through the queue and can pick from related recommendations when autoplay is enabled.
 - **Coupon Seller Bot.** I used SQLite for code inventory and made code assignment atomic. When an admin approves a payment reference, the bot allocates an unused code so overlapping approvals can’t claim the same one.
 - **Telegram Bot Analytics.** I used SQL for funnel and command totals, then pandas and matplotlib to visualize the results. The coupon funnel counts distinct users at each stage, while command volume and failures count events.
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="760">
+
 ## What I’m building now
 
 **December 2026 · Music by Relax.** I’m refining search-to-play and queue navigation in the Telegram Mini App so a listener can find a track, play it, and move through listening history or upcoming songs. [Follow the project](https://github.com/Subhamrogue/telegram-song-player-bot).
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="760">
+
 ## What I’m learning
 
 I’m building on my Python and C fundamentals and practicing SQL, pandas, and data visualization through projects like the bot analytics case study.
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="760">
 
 ## Contribution Snake
 
@@ -85,6 +129,10 @@ I’m building on my Python and C fundamentals and practicing SQL, pandas, and d
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Subhamrogue/Subhamrogue/snake-assets/snake-dark.svg">
   <img alt="Animated snake on my GitHub contribution grid" src="https://raw.githubusercontent.com/Subhamrogue/Subhamrogue/snake-assets/snake-light.svg">
 </picture>
+
+</td>
+</tr>
+</table>
 
 <table width="100%">
 <tr>
