@@ -4,13 +4,19 @@
 
 I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier for students to find, and use SQL and Python to analyze how people use a product.
 
+<table width="100%">
+<tr>
+<td width="760" align="center">
 <p align="center">
-  <a href="#ssctu-papers">SSCTU Papers</a> &nbsp;·&nbsp;
-  <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
-  <a href="#data-analysis">Data Analysis</a> &nbsp;·&nbsp;
-  <a href="#contribution-snake">Contribution Snake</a> &nbsp;·&nbsp;
+  <a href="#ssctu-papers">SSCTU Papers</a> &nbsp;◇&nbsp;
+  <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;◇&nbsp;
+  <a href="#data-analysis">Data Analysis</a> &nbsp;◇&nbsp;
+  <a href="#contribution-snake">Contribution Snake</a> &nbsp;◇&nbsp;
   <a href="#find-me">Find me</a>
 </p>
+</td>
+</tr>
+</table>
 
 <table width="100%">
 <tr>
