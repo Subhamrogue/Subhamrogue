@@ -12,11 +12,19 @@ I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier 
   <a href="#find-me">Find me</a>
 </p>
 
+<table width="100%">
+<tr>
+<td width="760">
+
 ## SSCTU Papers
 
 A student-made question paper archive for B.Tech CSE & AI. Browse by semester, subject, or year, then preview or download available internal and external exam papers.
 
 [![Open SSCTU Papers](https://img.shields.io/badge/Open-SSCTU%20Papers-E7C57A?style=for-the-badge&labelColor=58406E)](https://ssctu-students.pages.dev/)
+
+</td>
+</tr>
+</table>
 
 ## Telegram Bot Lab
 
@@ -78,10 +86,16 @@ I’m building on my Python and C fundamentals and practicing SQL, pandas, and d
   <img alt="Animated snake on my GitHub contribution grid" src="https://raw.githubusercontent.com/Subhamrogue/Subhamrogue/snake-assets/snake-light.svg">
 </picture>
 
+<table width="100%">
+<tr>
+<td width="760">
+
 ## Find me
 
 I’m open to collaborating on Telegram bots, student tools, and small data projects. Open a repository issue for a project-specific idea, or say hi on Instagram.
 
-[![GitHub](https://img.shields.io/badge/GitHub-58406E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subhamrogue)
+[![GitHub](https://img.shields.io/badge/GitHub-58406E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subhamrogue) &nbsp; [![Instagram @hyb.rog](https://img.shields.io/badge/Instagram-@hyb.rog-E7C57A?style=for-the-badge&logo=instagram&logoColor=white&labelColor=58406E)](https://www.instagram.com/hyb.rog/)
 
-[![Instagram @hyb.rog](https://img.shields.io/badge/Instagram-@hyb.rog-E7C57A?style=for-the-badge&logo=instagram&logoColor=white&labelColor=58406E)](https://www.instagram.com/hyb.rog/)
+</td>
+</tr>
+</table>
