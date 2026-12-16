@@ -14,7 +14,12 @@ I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier 
 
 <p align="center">
   <strong>Tech Stack</strong><br>
-  <code>Python</code> · <code>SQL</code> · <code>SQLite</code> · <code>aiogram</code> · <code>pandas</code> · <code>Cloudflare Pages</code>
+  <code><img alt="" width="16" height="16" src="https://cdn.simpleicons.org/python/4285BA">&nbsp;Python</code>
+  <code><img alt="" width="16" height="16" src="https://api.iconify.design/lucide/database.svg?color=%23A87C38">&nbsp;SQL</code>
+  <code><img alt="" width="16" height="16" src="https://cdn.simpleicons.org/sqlite/378FCA">&nbsp;SQLite</code>
+  <code><img alt="" width="16" height="16" src="https://docs.aiogram.dev/en/v4-baseline-3.x-optimised/_static/logo.png">&nbsp;aiogram</code>
+  <code><img alt="" width="16" height="16" src="https://cdn.simpleicons.org/pandas/7655B7">&nbsp;pandas</code>
+  <code><img alt="" width="16" height="16" src="https://cdn.simpleicons.org/cloudflarepages/F38020">&nbsp;Cloudflare&nbsp;Pages</code>
 </p>
 
 <table width="100%">
