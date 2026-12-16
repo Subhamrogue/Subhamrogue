@@ -12,6 +12,11 @@ I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier 
   <a href="#find-me"><img alt="Find me" src="https://img.shields.io/badge/Find%20me-A13B69?style=for-the-badge"></a>
 </p>
 
+<p align="center">
+  <strong>Tech Stack</strong><br>
+  <code>Python</code> · <code>SQL</code> · <code>SQLite</code> · <code>aiogram</code> · <code>pandas</code> · <code>Cloudflare Pages</code>
+</p>
+
 <table width="100%">
 <tr>
 <td width="760">
@@ -37,7 +42,7 @@ I build Telegram bots with `aiogram`, `aiohttp`, `SQLite`, and `yt-dlp` for digi
 | Build | Repository | What it does |
 | :--- | :--- | :--- |
 | 🎟️ **Coupon Selling Bot** | [telegram-coupon-seller-bot](https://github.com/Subhamrogue/telegram-coupon-seller-bot) | Digital coupon storefront with SQLite inventory, payment reference verification, and atomic code delivery. |
-| 🎵 **Music by Relax** | [telegram-song-player-bot](https://github.com/Subhamrogue/telegram-song-player-bot) | Direct song-name search with a Telegram Mini App audio player, chat queues, and on-demand audio sending. |
+| 🎵 **Music by Relax** | [telegram-song-player-bot](https://github.com/Subhamrogue/telegram-song-player-bot) <br> [Try on Telegram](https://t.me/Dudamusicbot) | Direct song-name search with a Telegram Mini App audio player, chat queues, and on-demand audio sending. |
 | 🤖 **Telegram Bot Maker** | [telegram-bot-maker](https://github.com/Subhamrogue/telegram-bot-maker) | Bot factory inside Telegram supporting 10 live templates (Music, Coupon Store, Support, FAQ, Feedback, Notes, Polls, File IDs, Welcome, Echo), stats, and broadcasts. |
 | ⭐ **Star Panel Referral Bot** | [Panelbot](https://github.com/Subhamrogue/Panelbot) | Referral & points reward bot (`python-telegram-bot` + SQLite) with dual-channel join verification, daily points, leaderboard, anti-cheat checks, and admin broadcast/stats. |
 
