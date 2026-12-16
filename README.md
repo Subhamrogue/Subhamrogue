@@ -4,19 +4,13 @@
 
 I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier for students to find, and use SQL and Python to analyze how people use a product.
 
-<table width="100%">
-<tr>
-<td width="760" align="center">
 <p align="center">
-  <a href="#ssctu-papers">SSCTU Papers</a> &nbsp;◇&nbsp;
-  <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;◇&nbsp;
-  <a href="#data-analysis">Data Analysis</a> &nbsp;◇&nbsp;
-  <a href="#contribution-snake">Contribution Snake</a> &nbsp;◇&nbsp;
-  <a href="#find-me">Find me</a>
+  <a href="#ssctu-papers"><img alt="SSCTU Papers" src="https://img.shields.io/badge/SSCTU%20Papers-936819?style=for-the-badge"></a>
+  <a href="#telegram-bot-lab"><img alt="Bot Lab" src="https://img.shields.io/badge/Bot%20Lab-7446AC?style=for-the-badge"></a>
+  <a href="#data-analysis"><img alt="Data Analysis" src="https://img.shields.io/badge/Data%20Analysis-13796B?style=for-the-badge"></a>
+  <a href="#contribution-snake"><img alt="Contribution Snake" src="https://img.shields.io/badge/Contribution%20Snake-315EA8?style=for-the-badge"></a>
+  <a href="#find-me"><img alt="Find me" src="https://img.shields.io/badge/Find%20me-A13B69?style=for-the-badge"></a>
 </p>
-</td>
-</tr>
-</table>
 
 <table width="100%">
 <tr>
