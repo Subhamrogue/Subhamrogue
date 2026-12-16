@@ -12,20 +12,15 @@ I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier 
   <a href="#find-me"><img alt="Find me" src="https://img.shields.io/badge/Find%20me-A13B69?style=for-the-badge"></a>
 </p>
 
-<p align="center"><strong>Tech Stack</strong></p>
-
-<table width="100%">
-<tr>
-  <td align="center" valign="middle" width="220"><img alt="" width="20" height="20" src="https://cdn.simpleicons.org/python/4285BA"><br><strong>Python</strong></td>
-  <td align="center" valign="middle" width="220"><img alt="" width="20" height="20" src="https://api.iconify.design/lucide/database.svg?color=%23A87C38"><br><strong>SQL</strong></td>
-  <td align="center" valign="middle" width="220"><img alt="" width="20" height="20" src="https://cdn.simpleicons.org/sqlite/378FCA"><br><strong>SQLite</strong></td>
-</tr>
-<tr>
-  <td align="center" valign="middle" width="220"><img alt="" width="20" height="20" src="https://docs.aiogram.dev/en/v4-baseline-3.x-optimised/_static/logo.png"><br><strong>aiogram</strong></td>
-  <td align="center" valign="middle" width="220"><img alt="" width="20" height="20" src="https://cdn.simpleicons.org/pandas/7655B7"><br><strong>pandas</strong></td>
-  <td align="center" valign="middle" width="220"><img alt="" width="20" height="20" src="https://cdn.simpleicons.org/cloudflarepages/F38020"><br><strong>Cloudflare Pages</strong></td>
-</tr>
-</table>
+<p align="center">
+  <strong>Tech Stack</strong><br>
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/python/4285BA">&#8288;&nbsp;<span>Python</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://api.iconify.design/lucide/database.svg?color=%23A87C38">&#8288;&nbsp;<span>SQL</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/sqlite/378FCA">&#8288;&nbsp;<span>SQLite</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://docs.aiogram.dev/en/v4-baseline-3.x-optimised/_static/logo.png">&#8288;&nbsp;<span>aiogram</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/pandas/7655B7">&#8288;&nbsp;<span>pandas</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/cloudflarepages/F38020">&#8288;&nbsp;<span>Cloudflare&nbsp;Pages</span></span>
+</p>
 
 <table width="100%">
 <tr>
