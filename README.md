@@ -5,27 +5,12 @@
 I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier for students to find, and use SQL and Python to analyze how people use a product.
 
 <p align="center">
-  <a href="#see-it-in-action">Demos</a> &nbsp;·&nbsp;
   <a href="#ssctu-papers">SSCTU Papers</a> &nbsp;·&nbsp;
   <a href="#telegram-bot-lab">Bot Lab</a> &nbsp;·&nbsp;
   <a href="#data-analysis">Data Analysis</a> &nbsp;·&nbsp;
   <a href="#contribution-snake">Contribution Snake</a> &nbsp;·&nbsp;
   <a href="#find-me">Find me</a>
 </p>
-
-## See it in action
-
-### SSCTU Papers
-
-The Semester 1 archive shows the Internal 3 Engineering Mathematics paper alongside the semester, subject, year, and exam filters. [Open this filtered view](https://ssctu-students.pages.dev/?view=archive&semester=1&exam=internal-3).
-
-<a href="https://ssctu-students.pages.dev/?view=archive&semester=1&exam=internal-3"><img src="https://github.com/user-attachments/assets/a6c647fd-10db-4be6-9a32-1af79222d06e" width="520" alt="SSCTU Papers Semester 1 archive with exam filters and the Internal 3 Engineering Mathematics paper"></a>
-
-### Music by Relax
-
-The Telegram Mini App has song search, a Now Playing screen, and an Up Next queue. [Try the bot in Telegram](https://t.me/Dudamusicbot) · [View the code](https://github.com/Subhamrogue/telegram-song-player-bot)
-
-<a href="https://t.me/Dudamusicbot"><img src="https://github.com/Subhamrogue/telegram-song-player-bot/blob/main/docs/pulsewave-preview.png?raw=true" width="690" alt="Music by Relax Telegram Mini App player interface"></a>
 
 ## SSCTU Papers
 
