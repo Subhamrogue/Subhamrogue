@@ -1,10 +1,11 @@
-![Subham under a warm golden moon with a violet sky and animated shooting stars](./profile-banner.svg)
+﻿![Subham under a warm golden moon with a violet sky and animated shooting stars](./profile-banner.svg)
 
 # Hi, I’m Subham
 
-I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier for students to find, and use SQL and Python to analyze how people use a product.
+I’m a B.Tech CSE & AI student. I build online IDEs, Telegram bots, make exam papers easier for students to find, and use SQL and Python to analyze how people use a product.
 
 <p align="center">
+  <a href="#online-ides"><img alt="Online IDEs" src="https://img.shields.io/badge/Online%20IDEs-C96A29?style=for-the-badge"></a>
   <a href="#ssctu-papers"><img alt="SSCTU Papers" src="https://img.shields.io/badge/SSCTU%20Papers-936819?style=for-the-badge"></a>
   <a href="#telegram-bot-lab"><img alt="Bot Lab" src="https://img.shields.io/badge/Bot%20Lab-7446AC?style=for-the-badge"></a>
   <a href="#data-analysis"><img alt="Data Analysis" src="https://img.shields.io/badge/Data%20Analysis-13796B?style=for-the-badge"></a>
@@ -15,12 +16,33 @@ I’m a B.Tech CSE & AI student. I build Telegram bots, make exam papers easier 
 <p align="center">
   <strong>Tech Stack</strong><br>
   <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/python/4285BA">&#8288;&nbsp;<span>Python</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://api.iconify.design/lucide/coffee.svg?color=%23FB923C">&#8288;&nbsp;<span>Java</span></span> &nbsp;
   <span><img alt="" align="absmiddle" width="16" height="16" src="https://api.iconify.design/lucide/database.svg?color=%23A87C38">&#8288;&nbsp;<span>SQL</span></span> &nbsp;
   <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/sqlite/378FCA">&#8288;&nbsp;<span>SQLite</span></span> &nbsp;
   <span><img alt="" align="absmiddle" width="16" height="16" src="https://docs.aiogram.dev/en/v4-baseline-3.x-optimised/_static/logo.png">&#8288;&nbsp;<span>aiogram</span></span> &nbsp;
   <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/pandas/7655B7">&#8288;&nbsp;<span>pandas</span></span> &nbsp;
+  <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/vercel/FFFFFF">&#8288;&nbsp;<span>Vercel</span></span> &nbsp;
   <span><img alt="" align="absmiddle" width="16" height="16" src="https://cdn.simpleicons.org/cloudflarepages/F38020">&#8288;&nbsp;<span>Cloudflare&nbsp;Pages</span></span>
 </p>
+
+<table width="100%">
+<tr>
+<td width="760">
+
+## Online IDEs
+
+Two browser-based coding IDEs built with **Monaco Editor** — one standalone hybrid cloud/WASM IDE with zero setup, and one powered by your own **Google Colab CPU** or local PC.
+
+| Project | Links | What it does |
+| :--- | :--- | :--- |
+| ☕ **RelaxKerno** | [Live Site](https://relaxkerno.vercel.app) <br> [relaxkerno](https://github.com/Subhamrogue/relaxkerno) | Standalone zero-setup hybrid IDE for **12 languages & modes** (Java 21/17, Python, C, C++, Go, Rust, Kotlin, C#, SQL, JS, TS & Live HTML/CSS/JS Preview) with WASM workers, cloud sandboxes, **8-problem DSA Practice Pack**, **JS/Python Step Visualizer**, free AI assistant, installable PWA, short `/s/<id>` share links & optional Supabase sync. |
+| ⚙️ **Kerno** | [Live Site](https://kerno-ide.vercel.app) <br> [kerno-ide](https://github.com/Subhamrogue/kerno-ide) <br> [Open in Colab ↗](https://colab.research.google.com/github/Subhamrogue/kerno-ide/blob/main/colab_java_backend.ipynb) | Dark-mode **Java 21** & multi-language IDE designed in Figma that connects to your own **Google Colab CPU** (6 GB+ heap, Maven JARs, live PTY terminal) or local PC — includes 1-click **Open in Colab** notebook, direct `.ipynb` download & live 30s health monitor. |
+
+[![Open RelaxKerno](https://img.shields.io/badge/Open-RelaxKerno-10B981?style=for-the-badge&labelColor=0C0F15)](https://relaxkerno.vercel.app) &nbsp; [![Open Kerno](https://img.shields.io/badge/Open-Kerno%20(Colab)-FB923C?style=for-the-badge&labelColor=0C0F15)](https://kerno-ide.vercel.app)
+
+</td>
+</tr>
+</table>
 
 <table width="100%">
 <tr>
